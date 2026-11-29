@@ -1,0 +1,7 @@
+# Native LiteLLM API-key routes shown in the setup prompt.
+[native]
+openai = "OPENAI_API_KEY"
+gemini = "GEMINI_API_KEY"
+anthropic = "ANTHROPIC_API_KEY"
+openrouter = "OPENROUTER_API_KEY"
+groq = "GROQ_API_KEY"

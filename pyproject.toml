@@ -1,0 +1,34 @@
+[project]
+name = "flagpilot"
+version = "0.1.0"
+description = "An approval-gated Flagsmith CLI and MCP assistant"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=1.0,<2",
+    "litellm>=1.80,<2",
+    "mcp>=1.25,<2",
+    "httpx>=0.27,<1",
+    "typer>=0.15,<1",
+    "rich>=13,<16",
+    "pydantic>=2.10,<3",
+    "keyring>=25,<26",
+    "jsonschema>=4.23,<5",
+]
+
+[project.scripts]
+flagpilot = "flagpilot.cli:app"
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.setuptools.package-data]
+flagpilot = ["providers.toml"]
